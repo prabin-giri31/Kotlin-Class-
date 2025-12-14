@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "662754142424",
+    "firebase_url": "https://pharmatrack-df0d6-default-rtdb.firebaseio.com",
+    "project_id": "pharmatrack-df0d6",
+    "storage_bucket": "pharmatrack-df0d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662754142424:android:20a9f3f6dd5c0f627d0fad",
+        "android_client_info": {
+          "package_name": "com.example.mobileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5GY6oaQ52NKi1qj0J70icSZiPGlhe55s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
